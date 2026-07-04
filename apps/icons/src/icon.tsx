@@ -3,7 +3,7 @@ import { Suspense } from 'react';
 
 import styles from './icon.module.css';
 
-import { type WBIcon, iconMap } from '../dist';
+import { type WBIcon, iconMap } from '../dist.js';
 
 type IconProps = {
   name: WBIcon;

@@ -1,4 +1,3 @@
-/// <reference types="vitest/config" />
 import react from '@vitejs/plugin-react';
 import path from 'node:path';
 import { type PluginOption, defineConfig } from 'vite';
@@ -47,6 +46,7 @@ export default defineConfig(({ mode }) => {
   }
 
   const sdkDirectory = path.resolve(import.meta.dirname, '../../packages/sdk');
+  const iconsDirectory = path.resolve(import.meta.dirname, '../../apps/icons');
 
   return {
     plugins,
@@ -82,8 +82,9 @@ export default defineConfig(({ mode }) => {
       ],
     },
     server: {
-      host: 'localhost',
-      port: 4200,
+      host: '0.0.0.0',
+      port: 5000,
+      allowedHosts: true,
     },
     build: {
       rollupOptions: {},

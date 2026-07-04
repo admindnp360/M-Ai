@@ -3,7 +3,7 @@
   "version": "0.0.0",
   "private": true,
   "scripts": {
-    "dev": "concurrently 'pnpm typecheck:watch' 'vite'",
+    "dev": "vite",
     "fix-worker": "tsx scripts/fix-worker/fix-worker.ts",
     "build": "vite build && pnpm fix-worker",
     "build:analyze": "ANALYZE=true vite build",
